@@ -39,7 +39,7 @@
                         <p class="text-sm text-gray-600">Anos de Tradição</p>
                     </div>
                     <div>
-                        <p class="text-3xl font-900 text-amber-600">10K+</p>
+                        <p class="text-3xl font-900 text-amber-600">1k+</p>
                         <p class="text-sm text-gray-600">Clientes Felizes</p>
                     </div>
                     <div>
@@ -52,7 +52,7 @@
             <!-- Right Image -->
             <div class="relative hidden lg:block">
                 <div class="relative overflow-hidden rounded-3xl shadow-2xl h-96">
-                    <img src="{{ asset('images/karol.jpg') }}"
+                    <img src="images/Karol.jpg" 
                          alt="GK Barbearia Premium" 
                          class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
@@ -149,10 +149,14 @@
             @foreach($services as $service)
             <div class="group bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-amber-200">
                 
-                <!-- Icon -->
-                <div class="w-16 h-16 bg-gradient-to-br from-amber-100 to-amber-50 rounded-xl flex items-center justify-center mb-6 group-hover:from-amber-200 transition-all">
-                    <i class="fas fa-scissors text-amber-600 text-2xl"></i>
-                </div>
+                        <!-- Icon/Image -->
+                        <div class="w-64 h-64 bg-gradient-to-br from-amber-100 to-amber-50 rounded-2xl flex items-center justify-center mb-6 group-hover:from-amber-200 transition-all overflow-hidden shadow-lg">
+                            @if($service->image)
+                                <img src="{{ asset($service->image) }}" alt="{{ $service->name }}" class="w-full h-full object-cover">
+                            @else
+                                <i class="fas fa-scissors text-amber-600 text-5xl"></i>
+                            @endif
+                        </div>
 
                 <!-- Content -->
                 <h3 class="text-xl font-bold text-gray-900 mb-3">{{ $service->name }}</h3>
@@ -189,21 +193,36 @@
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            @for($i = 1; $i <= 8; $i++)
-            <div class="group relative rounded-2xl overflow-hidden bg-gray-200 h-80 cursor-pointer shadow-md hover:shadow-2xl transition-all duration-300">
-                <img src="https://images.unsplash.com/photo-{{ 1599351751696 + $i }}?w=400&h=400&fit=crop" 
-                     alt="Trabalho {{ $i }}" 
-                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90 group-hover:brightness-100">
-                
-                <!-- Overlay -->
-                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-6">
-                    <div>
-                        <p class="text-amber-400 font-bold">Corte Premium</p>
-                        <p class="text-white text-sm">Trabalho especializado</p>
+                                @php
+                        $imagens = [
+                            'Corte.png',
+                            'Luzes.png',
+                            'Nevou.png',
+                            'pigmentação.png',
+                            'pretin.png',
+                            'Reflexo.png',
+                            'serviços_nevou.png',
+                            'Vermelhão.png',
+                        ];
+                        @endphp
+
+                @foreach($imagens as $index => $imagem)
+                    <div class="group relative rounded-2xl overflow-hidden bg-gray-200 h-80 cursor-pointer shadow-md hover:shadow-2xl transition-all duration-300">
+                            <img src="{{ asset('images/' . $imagem) }}" 
+                            alt="Corte {{ $index + 1 }}" 
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90 group-hover:brightness-100">
+                        
+                            <!-- Overlay -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-6">
+                                <div>
+                                    <p class="text-amber-400 font-bold">Corte Premium</p>
+                                    <p class="text-white text-sm">Trabalho especializado</p>
+                                </div>
+                            </div>
                     </div>
-                </div>
-            </div>
-            @endfor
+                @endforeach
+
+
         </div>
 
         <div class="text-center mt-12">
@@ -235,7 +254,7 @@
                     <i class="fas fa-phone text-amber-600 text-xl"></i>
                 </div>
                 <h3 class="font-bold text-gray-900 mb-2">Telefone</h3>
-                <p class="text-gray-600">(11) 9999-9999</p>
+                <p class="text-gray-600">(31) 982502604</p>
             </div>
 
             <!-- Email -->

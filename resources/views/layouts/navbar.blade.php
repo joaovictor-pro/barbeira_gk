@@ -2,16 +2,16 @@
     <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         <!-- Logo -->
         <a href="/" class="flex items-center gap-2 group">
-            <div class="relative">
-                <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow">
-                    <i class="fas fa-scissors text-white text-lg"></i>
+                <div class="relative">
+                    <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow overflow-hidden border border-black">
+                        <img src="{{ asset('images/Karol.jpg') }}" alt="GK Barbearia Logo" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                    <span class="text-lg font-900 text-black">GK</span>
+                     <span class="text-xs font-bold text-amber-600 -mt-1">BARBEARIA</span>
                 </div>
-            </div>
-            <div class="flex flex-col">
-                <span class="text-lg font-900 text-gray-900">GK</span>
-                <span class="text-xs font-bold text-amber-600 -mt-1">BARBEARIA</span>
-            </div>
-        </a>
+</a>
 
         <!-- Desktop Navigation -->
         <div class="hidden lg:flex items-center gap-8">

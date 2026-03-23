@@ -31,20 +31,11 @@
         </a>
         @endif
 
-        <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition">
-            <i class="fas fa-users w-5"></i>
-            <span class="font-600">Clientes</span>
-        </a>
+        
 
-        <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition">
-            <i class="fas fa-chart-bar w-5"></i>
-            <span class="font-600">Financeiro</span>
-        </a>
+        
 
-        <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-800 transition">
-            <i class="fas fa-cog w-5"></i>
-            <span class="font-600">Configurações</span>
-        </a>
+        
     </nav>
 
     <!-- Logout -->

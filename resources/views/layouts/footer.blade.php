@@ -30,9 +30,8 @@
             <div>
                 <h3 class="font-bold mb-4 text-white">Horários</h3>
                 <ul class="space-y-2 text-gray-400 text-sm">
-                    <li>Seg - Sex: 09:00 - 20:00</li>
-                    <li>Sábado: 08:00 - 18:00</li>
-                    <li>Domingo: 09:00 - 14:00</li>
+                    <li>Ter - Sab: 09:00 - 20:00</li>
+                    <li>Dom-Seg: Fechado</li>
                 </ul>
             </div>
 
@@ -67,7 +66,7 @@
         <!-- Bottom -->
         <div class="border-t border-gray-800 pt-8">
             <p class="text-center text-gray-500 text-sm">
-                &copy; 2024 <span class="text-amber-400 font-bold">GK BARBEARIA</span>. Todos os direitos reservados.
+                &copy; 2026 <span class="text-amber-400 font-bold">GK BARBEARIA</span>. Todos os direitos reservados.
             </p>
         </div>
     </div>

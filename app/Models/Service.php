@@ -14,8 +14,10 @@ class Service extends Model
         'description',
         'price',
         'duration_minutes',
+        'image',
         'icon',
         'is_active',
+        
     ];
 
     public function appointments()
